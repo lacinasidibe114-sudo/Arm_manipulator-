@@ -1,0 +1,16 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro">
+
+  <!-- ============================================================ -->
+  <!-- Plugin ros2_control pour Gazebo Fortress (ignition-gazebo6)  -->
+  <!-- NOTE : la syntaxe ign_* est pour FORTRESS                     -->
+  <!--        la syntaxe gz_*   est pour HARMONIC                    -->
+  <!-- ============================================================ -->
+  <gazebo>
+    <plugin filename="ign_ros2_control-system"
+            name="ign_ros2_control::IgnitionROS2ControlPlugin">
+      <parameters>$(find controller)/config/arm_controller.yaml</parameters>
+    </plugin>
+  </gazebo>
+
+</robot>
